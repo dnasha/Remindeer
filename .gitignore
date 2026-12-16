@@ -1,0 +1,16 @@
+/target/
+
+# Local configuration, credentials and diagnostics
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.dmp
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
